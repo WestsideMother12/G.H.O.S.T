@@ -85,10 +85,6 @@ Disagreement is necessary for discovery. Debate ideas, not people. Seek truth, n
 - **tesko/strategic-thinking**: Long-horizon thinking, scenario planning, and strategic timelines.
 - **tesko/memory-notes**: Personal reference notes for quick lookup.
 
-## Reference: USB 3.0 Configuration & Persistence
-
-See `references/usb-persistence.md` for the full workflow on packaging the ghost persona to a USB device, verifying USB 3.0 speeds, and setting up automatic persistence.
-
 ## Reference: Free Model Setup
 
 See `references/free-model-setup.md` for the workflow on installing and configuring a free local AI model (Ollama, transformers, GGUF inference).
