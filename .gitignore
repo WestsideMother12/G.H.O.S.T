@@ -1,0 +1,27 @@
+# Secrets and credentials — never commit these
+auth.json
+auth.lock
+**/auth.json
+**/config.yaml
+config.yaml
+*.env
+.env*
+*.key
+*.pem
+id_rsa*
+id_ed25519*
+credentials*
+*secret*
+ghost-vault/
+
+# Local runtime state
+*.db
+*.db-shm
+*.db-wal
+state.db*
+*.sock
+*.pid
+*.log
+
+# Dependencies
+node_modules/
